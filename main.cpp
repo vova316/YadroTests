@@ -36,11 +36,4 @@ int main()
                   << "\t" << errors3[i] << std::endl;
     }
 
-    // std::cout << "Interpolated:" << std::endl;
-    // for(int i = 0; i < quant_signal2.size(); ++i){
-    //     std::cout << quant_signal2[i] << std::endl;
-    // }
-    //check_error(sin_generator(45.0, 400.0, 0.0, 1.0), inter_signal);
-    // check_error16bit(quant_signal2, inter_16bit);
-
 }
